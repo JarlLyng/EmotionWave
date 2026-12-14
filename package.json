@@ -14,7 +14,8 @@
   "overrides": {
     "esbuild": "^0.28.1",
     "@bomb.sh/tab": "^0.0.22",
-    "tar": "^8.0.2"
+    "tar": "^8.0.2",
+    "readdir-glob": "^4.0.0"
   },
   "scripts": {
     "build": "nuxt build",
