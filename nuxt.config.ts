@@ -24,7 +24,7 @@ export default defineNuxtConfig({
         }
       ]
     },
-    workbox: {
+    generateSW: {
       navigateFallback: '/',
       globPatterns: ['**/*.{js,css,html,png,svg,ico}']
     },
